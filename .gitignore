@@ -1,0 +1,29 @@
+# Keil MDK 编译产物
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.lst
+*.map
+*.iex
+*.htm
+*.dep
+*.bak
+*.build_log.htm
+*.lnp
+*.sct.bak
+JLinkLog.txt
+*.uvguix.*
+*.uvoptx
+
+# MDK-ARM 编译中间目录
+MDK-ARM/CAT_ANIM/*.o
+MDK-ARM/CAT_ANIM/*.d
+MDK-ARM/CAT_ANIM/*.crf
+MDK-ARM/CAT_ANIM/*.hex
+MDK-ARM/CAT_ANIM/*.axf
+
+# Windows
+Thumbs.db
+Desktop.ini

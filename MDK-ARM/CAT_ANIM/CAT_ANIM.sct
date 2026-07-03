@@ -1,0 +1,19 @@
+; *************************************************************
+; *** Scatter-Loading Description File for STM32L431RCT6    ***
+; *** Flash: 256KB, SRAM1: 48KB, SRAM2: 16KB              ***
+; *************************************************************
+
+LR_IROM1 0x08000000 0x00040000  {    ; load region size_region (256KB Flash)
+  ER_IROM1 0x08000000 0x00040000  {  ; load address = execution address
+   *.o (RESET, +First)
+   *(InRoot$$Sections)
+   .ANY (+RO)
+   .ANY (+XO)
+  }
+  RW_IRAM1 0x20000000 0x0000C000  {  ; SRAM1: 48KB
+   .ANY (+RW +ZI)
+  }
+  RW_IRAM2 0x10000000 0x00004000  {  ; SRAM2: 16KB
+   .ANY (+RW +ZI)
+  }
+}
